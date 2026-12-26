@@ -57,6 +57,7 @@ Leetcode solution using java ( DSA).
 |  |
 | ------- |
 | [0046-permutations](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0090-subsets-ii) |
@@ -88,6 +89,7 @@ Leetcode solution using java ( DSA).
 | ------- |
 | [0046-permutations](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0078-subsets) |
 | [0085-maximal-rectangle](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0090-subsets-ii) |
@@ -596,4 +598,8 @@ Leetcode solution using java ( DSA).
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/1051-height-checker) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
