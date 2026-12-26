@@ -10,7 +10,6 @@ class Solution {
                 al.add(i);
             }
         }
-        Collections.sort(al);
         return al;
         
     }
