@@ -167,6 +167,7 @@ Leetcode solution using java ( DSA).
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3838-weighted-word-mapping](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3842-toggle-light-bulbs) |
 | [3904-smallest-stable-index-ii](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3904-smallest-stable-index-ii) |
 ## Math
 |  |
@@ -357,6 +358,7 @@ Leetcode solution using java ( DSA).
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3536-maximum-product-of-two-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -383,6 +385,7 @@ Leetcode solution using java ( DSA).
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3790-smallest-all-ones-multiple](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3790-smallest-all-ones-multiple) |
+| [3842-toggle-light-bulbs](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3842-toggle-light-bulbs) |
 ## Queue
 |  |
 | ------- |
@@ -512,6 +515,7 @@ Leetcode solution using java ( DSA).
 | [3612-process-string-with-special-operations-i](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3612-process-string-with-special-operations-i) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 | [3838-weighted-word-mapping](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/3842-toggle-light-bulbs) |
 ## Segment Tree
 |  |
 | ------- |
