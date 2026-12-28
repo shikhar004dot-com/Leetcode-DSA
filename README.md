@@ -7,6 +7,7 @@ Leetcode solution using java ( DSA).
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0005-longest-palindromic-substring) |
+| [0012-integer-to-roman](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0020-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0043-multiply-strings) |
 | [0049-group-anagrams](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0049-group-anagrams) |
@@ -175,6 +176,7 @@ Leetcode solution using java ( DSA).
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0012-integer-to-roman) |
 | [0043-multiply-strings](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0043-multiply-strings) |
 | [0172-factorial-trailing-zeroes](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0204-count-primes) |
@@ -365,6 +367,7 @@ Leetcode solution using java ( DSA).
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0128-longest-consecutive-sequence) |
