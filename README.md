@@ -7,6 +7,7 @@ Leetcode solution using java ( DSA).
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0005-longest-palindromic-substring) |
+| [0008-string-to-integer-atoi](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0020-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/shikhar004dot-com/Leetcode-DSA/tree/master/0043-multiply-strings) |
